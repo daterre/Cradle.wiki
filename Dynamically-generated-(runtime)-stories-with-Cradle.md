@@ -27,7 +27,7 @@ public class ExampleDynamicStory : Story
 			Passages[passageName] = new StoryPassage(passageName, new string[] { "some tag" }, DynamicPassageContent);
 	}
 
-	// This 
+	// Load metadata from the database and generate text and links that match the current passage
 	IStoryThread DynamicPassageContent()
 	{
 		// First, load the text from this passage from the database and 
